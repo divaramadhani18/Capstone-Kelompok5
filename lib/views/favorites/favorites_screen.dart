@@ -235,7 +235,7 @@ class _FavoriteBookCard extends StatelessWidget {
                                 borderRadius: BorderRadius.circular(8),
                               ),
                               child: const Text(
-                                '+ Tambah ke Keranjang',
+                                '+ Keranjang',
                                 style: TextStyle(
                                   fontSize: 11,
                                   fontWeight: FontWeight.bold,

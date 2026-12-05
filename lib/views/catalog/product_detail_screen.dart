@@ -70,13 +70,14 @@ class ProductDetailScreen extends StatelessWidget {
       child: Row(
         mainAxisAlignment: MainAxisAlignment.spaceBetween,
         children: [
-          TextButton.icon(
+          IconButton(
             onPressed: () => Navigator.pop(context),
-            icon: const Icon(Icons.arrow_back, size: 18, color: AppColors.textPrimary),
-            label: const Text(
-              'Katalog',
-              style: TextStyle(fontSize: 13, color: AppColors.textPrimary),
+            icon: const Icon(
+              Icons.arrow_back_ios_new,
+              size: 18,
+              color: AppColors.textPrimary,
             ),
+            tooltip: 'Kembali',
           ),
           const Text(
             'Detail Buku',
